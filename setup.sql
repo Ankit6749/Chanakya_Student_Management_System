@@ -48,3 +48,9 @@ CREATE TABLE IF NOT EXISTS attendance (
     FOREIGN KEY (student_id) REFERENCES students(student_id) ON DELETE CASCADE,
     UNIQUE (student_id, attendance_date)
 );
+CREATE TABLE IF NOT EXISTS batches (
+    batch_id INT AUTO_INCREMENT PRIMARY KEY,
+    batch_name VARCHAR(100) NOT NULL,
+    class_name VARCHAR(20) NOT NULL,
+    status VARCHAR(20) DEFAULT 'Active'
+);
